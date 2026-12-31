@@ -91,21 +91,21 @@
 
 ---
 
-## Desktop Companion — LIMBO v2.1.54 (Windows x64 · Rust)
+## Desktop Companion — LIMBO v2.1.55 (Windows x64 · Rust)
 
 <div align="center">
   <a href="https://6i6.lol/limbo">
-    <img src="docs/card-limbo.png" alt="LIMBO v2.1.54 — Native Rust & Tauri v2 Tactical Console for Diablo IV" width="100%" />
+    <img src="docs/card-limbo.png" alt="LIMBO v2.1.55 — Native Rust & Tauri v2 Tactical Console for Diablo IV" width="100%" />
   </a>
 </div>
 
-Pair **`6i6.lol/d4`** with [**LIMBO**](https://github.com/uh616/limbo) — a lightweight (~2.6 MB) native Rust + Tauri v2 companion console for Diablo IV on Windows 10/11:
+Pair **`6i6.lol/d4`** with [**LIMBO**](https://github.com/uh616/limbo) — a lightweight (~2.7 MB) native Rust + Tauri v2 companion console for Diablo IV on Windows 10/11:
 - **6-Slot 8-Mode Skill Deck (`10 ms` cadence)** with Cross-Slot Conditions (`If S2 Ready` / `On CD`) and Hold-Channel micro-release (`Whirlwind`, `Dance of Knives`).
 - **0.04 ms Dual-Orb Vision** supporting **both Centered & Left Corner HUDs** (`Auto`), Barrier-piercing HP, Anti-Poison, and **all 8 classes** (incl. Paladin & Warlock).
 - **PRO In-Game Build Planner (`Alt+B`)** importing InfinityBuilds, D4Builds, Mobalytics, Maxroll & D2Core with all 80 Paragon boards + 1-click `→ OCR` affixes.
-- **Native Windows WinRT OCR Auto-Roller (`F10`)** backed by the exact same verified 3.3.0 client affix database (`647` affixes), **Auto Party Abuse (`F7`)**, **Smart GA/Mythic Auto-Junk (`Alt+J`)**, and **In-Game Helltide Map (`Alt+M`)**.
+- **Native Windows WinRT OCR Auto-Roller (`F10`)** backed by the exact same verified 3.3.0 client affix database (`647` affixes), **Auto Party Abuse (`F7`)**, **Smart GA/Mythic Auto-Junk (`Alt+J`)**, and **Live Auto-Following Helltide Map (`Alt+M`)** with official icons, active Mystery/Living Steel chests & Kixxarth routes.
 
-> [**Download LIMBO v2.1.54 (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**LIMBO Repository (`uh616/limbo`)**](https://github.com/uh616/limbo) · [**Full Wiki & Guide**](https://6i6.lol/limbo/wiki)
+> [**Download LIMBO v2.1.55 (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**LIMBO Repository (`uh616/limbo`)**](https://github.com/uh616/limbo) · [**Full Wiki & Guide**](https://6i6.lol/limbo/wiki)
 
 ---
 

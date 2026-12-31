@@ -86,21 +86,21 @@
 
 ---
 
-## Нативный десктоп-компаньон — LIMBO v2.1.54 (Windows x64 · Rust)
+## Нативный десктоп-компаньон — LIMBO v2.1.55 (Windows x64 · Rust)
 
 <div align="center">
   <a href="https://6i6.lol/limbo">
-    <img src="docs/card-limbo.png" alt="LIMBO v2.1.54 — Тактическая консоль на Rust для Diablo IV" width="100%" />
+    <img src="docs/card-limbo.png" alt="LIMBO v2.1.55 — Тактическая консоль на Rust для Diablo IV" width="100%" />
   </a>
 </div>
 
-В связке с веб-порталом работает [**LIMBO**](https://github.com/uh616/limbo) — лёгкая (~2.6 МБ) тактическая консоль на чистом Rust + Tauri v2 без чтения памяти и инжекта DLL:
+В связке с веб-порталом работает [**LIMBO**](https://github.com/uh616/limbo) — лёгкая (~2.7 МБ) тактическая консоль на чистом Rust + Tauri v2 без чтения памяти и инжекта DLL:
 - **6-слотовый конструктор с 8 режимами (10 мс)** и условиями между слотами.
 - **0.04 мс Двойной Vision** (Centered и Left Corner HUD, ХП сквозь Барьер и Анти-Яд, **все 8 классов**).
 - **PRO Встроенный Билд-Планнер (`Alt+B`)** с импортом из 5 сайтов, всеми 80 досками Парагона и кнопкой `→ OCR`.
-- **Встроенный WinRT OCR Авто-ролл (`F10`)** на той же проверенной базе 3.3.0 (`647` аффиксов), **Авто Пати Абуз (`F7`)**, **Умный авто-мусор GA/Мификов (`Alt+J`)** и **карта Helltide (`Alt+M`)**.
+- **Встроенный WinRT OCR Авто-ролл (`F10`)** на той же проверенной базе 3.3.0 (`647` аффиксов), **Авто Пати Абуз (`F7`)**, **Умный авто-мусор GA/Мификов (`Alt+J`)** и **живая карта активного Helltide (`Alt+M`)** с официальными иконками, текущими сундуками и маршрутами Киксарта.
 
-> [**Скачать LIMBO v2.1.54 (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Репозиторий LIMBO**](https://github.com/uh616/limbo) · [**Подробная Wiki**](https://6i6.lol/limbo/wiki)
+> [**Скачать LIMBO v2.1.55 (.exe)**](https://github.com/uh616/limbo/releases/latest) · [**Репозиторий LIMBO**](https://github.com/uh616/limbo) · [**Подробная Wiki**](https://6i6.lol/limbo/wiki)
 
 ---
 
